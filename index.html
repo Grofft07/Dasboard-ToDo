@@ -225,71 +225,14 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
 .cl-item{display:flex;align-items:flex-start;gap:10px;padding:8px 8px;border-radius:10px;cursor:pointer;user-select:none;transition:transform .12s ease, background .15s ease;}
 .cl-item:hover{background:var(--canvas-2);}
 .cl-item:active{transform:scale(.98);}
-.cl-item.has-problem:not(.solved){background:#FDEDEF;}
-.cl-item.has-problem:not(.solved):hover{background:#FCE1E5;}
 .cl-check{
   width:19px;height:19px;border-radius:6px;border:1.5px solid var(--line);flex-shrink:0;margin-top:1px;
   display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;background:var(--white);
   transition:transform .15s cubic-bezier(.34,1.56,.64,1), background .15s ease, border-color .15s ease;
 }
 .cl-item.done .cl-check{background:var(--selesai);border-color:var(--selesai);transform:scale(1.08);}
-.cl-item-main{flex:1;min-width:0;}
 .cl-item-label{font-size:13px;color:var(--ink);line-height:1.45;}
 .cl-item.done .cl-item-label{color:var(--muted);text-decoration:line-through;}
-.cl-item-desc{font-size:11.5px;color:var(--muted);line-height:1.4;margin-top:2px;}
-.cl-item.done .cl-item-desc{text-decoration:line-through;}
-.cl-status-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;}
-.cl-status-btn{
-  border:1.5px solid var(--line);background:var(--white);border-radius:20px;padding:4px 11px;
-  font-size:11px;font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:5px;
-  transition:all .15s ease;
-}
-.cl-status-btn:hover{border-color:var(--accent);color:var(--accent-dark);}
-.cl-status-btn.good.active{background:var(--selesai);border-color:var(--selesai);color:#fff;}
-.cl-status-btn.bad.active{background:var(--tinggi);border-color:var(--tinggi);color:#fff;}
-.cl-problem-box{width:100%;margin-top:8px;background:var(--white);border:1.5px solid #F6D2D8;border-radius:12px;padding:10px 11px;display:flex;flex-direction:column;gap:8px;}
-.cl-problem-note{
-  width:100%;min-height:52px;resize:vertical;border:1px solid var(--line);border-radius:9px;padding:8px 10px;
-  font-size:12.5px;font-family:inherit;color:var(--ink);background:var(--canvas-2);
-}
-.cl-problem-note:focus{outline:none;border-color:var(--accent);}
-.cl-solve-btn{
-  align-self:flex-start;border:1.5px solid var(--tinggi);background:#fff;color:var(--tinggi);
-  border-radius:20px;padding:6px 13px;font-size:11.5px;font-weight:700;
-}
-.cl-solve-btn:hover{background:#FDEDEF;}
-.cl-solve-btn.solved{border-color:var(--selesai);color:#fff;background:var(--selesai);}
-.cl-solve-btn.solved:hover{background:#249456;}
-.cl-item.solved .cl-problem-box{border-color:var(--line-soft);opacity:.85;}
-.cl-problem-summary{
-  display:inline-flex;align-items:center;gap:6px;background:#FDEDEF;color:#B23A4E;border:1px solid #F6D2D8;
-  border-radius:20px;padding:6px 13px;font-size:11.5px;font-weight:700;margin-bottom:14px;
-}
-.cl-problem-summary.ok{background:#E7F7EE;color:#1F8A4C;border-color:#CDEFDA;}
-.cl-problem-summary{cursor:pointer;}
-.cl-problem-summary:hover{filter:brightness(0.97);}
-
-/* ===== Riwayat Masalah drawer ===== */
-.ph-day{border-bottom:1px solid var(--line-soft);padding:14px 0;}
-.ph-day:first-child{padding-top:0;}
-.ph-day:last-child{border-bottom:none;}
-.ph-day-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;}
-.ph-day-date{font-family:'Poppins',sans-serif;font-weight:700;font-size:13px;color:var(--ink);}
-.ph-day-badges{display:flex;gap:6px;}
-.ph-badge{font-size:10.5px;font-weight:700;border-radius:20px;padding:3px 9px;}
-.ph-badge.open{background:#FDEDEF;color:#B23A4E;}
-.ph-badge.solved{background:#E7F7EE;color:#1F8A4C;}
-.ph-item{background:var(--canvas-2);border:1px solid var(--line-soft);border-radius:12px;padding:11px 13px;margin-bottom:8px;}
-.ph-item:last-child{margin-bottom:0;}
-.ph-item.solved{opacity:.75;}
-.ph-item-label{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.4;}
-.ph-item-section{font-size:10.5px;color:var(--muted);margin-top:2px;}
-.ph-item-note{font-size:12px;color:var(--ink);background:var(--white);border:1px solid var(--line-soft);border-radius:9px;padding:8px 10px;margin-top:7px;line-height:1.45;white-space:pre-wrap;}
-.ph-item-note.empty{color:var(--muted);font-style:italic;}
-.ph-item-status{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;border-radius:20px;padding:3px 9px;margin-top:8px;}
-.ph-item-status.open{background:var(--tinggi);color:#fff;}
-.ph-item-status.solved{background:var(--selesai);color:#fff;}
-.ph-empty-note{color:var(--muted);font-size:13px;text-align:center;padding:30px 10px;}
 .cal-cell:hover{border-color:var(--accent);background:var(--accent-soft);}
 .cal-cell.today{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;}
 .cal-cell.pad{opacity:.42;}
@@ -316,34 +259,6 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
 .eval-wswn{margin-bottom:10px;}
 .eval-wswn .txt{font-size:12.5px;color:var(--ink);line-height:1.55;white-space:pre-wrap;overflow-wrap:break-word;}
 .eval-meta-row{display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-bottom:10px;}
-
-/* ===== Uang Harian & Pengeluaran ===== */
-.keu-card{background:var(--white);border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line-soft);padding:18px 20px;max-height:calc(100vh - 260px);overflow-y:auto;}
-.keu-summary{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;}
-.keu-summary-box{flex:1;min-width:130px;border-radius:14px;padding:12px 14px;border:1.5px solid var(--line-soft);background:var(--canvas-2);}
-.keu-summary-box .lbl{font-size:10.5px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.3px;}
-.keu-summary-box .val{font-family:'Poppins',sans-serif;font-weight:700;font-size:16px;margin-top:4px;}
-.keu-summary-box.masuk .val{color:#1F8A4C;}
-.keu-summary-box.keluar .val{color:#B23A4E;}
-.keu-summary-box.saldo .val{color:var(--ink);}
-.keu-day-group{margin-bottom:20px;}
-.keu-day-group:last-child{margin-bottom:0;}
-.keu-day-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:11px;padding-bottom:9px;border-bottom:1px solid var(--line-soft);}
-.keu-day-head .d{font-family:'Poppins',sans-serif;font-weight:700;font-size:13.5px;color:var(--ink);}
-.keu-day-head .totals{font-size:11px;color:var(--muted);display:flex;gap:10px;}
-.keu-day-head .totals .in{color:#1F8A4C;font-weight:700;}
-.keu-day-head .totals .out{color:#B23A4E;font-weight:700;}
-.keu-entry{border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:10px;background:var(--canvas-2);}
-.keu-entry:last-child{margin-bottom:0;}
-.keu-entry-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
-.keu-badge{font-size:10.5px;font-weight:700;border-radius:20px;padding:3px 10px;}
-.keu-badge.masuk{background:#E7F7EE;color:#1F8A4C;}
-.keu-badge.keluar{background:#FDEDEF;color:#B23A4E;}
-.keu-jumlah{font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;}
-.keu-jumlah.masuk{color:#1F8A4C;}
-.keu-jumlah.keluar{color:#B23A4E;}
-.keu-kategori{font-size:12px;color:var(--ink);font-weight:600;margin-bottom:3px;}
-.keu-ket{font-size:11.5px;color:var(--muted);line-height:1.4;}
 
 /* ===== Anak Baru (Onboarding) ===== */
 .emp-wrap{display:flex;flex-direction:column;gap:20px;max-height:calc(100vh - 260px);overflow-y:auto;padding-right:2px;}
@@ -686,8 +601,7 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
           <button class="vt-btn active" id="btnViewChecklist" type="button">✅ Checklist Harian</button>
           <button class="vt-btn" id="btnViewCalendar" type="button">🗓️ Kalender</button>
           <button class="vt-btn" id="btnViewList" type="button">📋 List Harian</button>
-          <button class="vt-btn" id="btnViewKeuangan" type="button">💰 Uang Harian</button>
-          <button class="vt-btn" id="btnViewEval" type="button">📝 Catatan</button>
+          <button class="vt-btn" id="btnViewEval" type="button">📝 Evaluasi</button>
           <button class="vt-btn" id="btnViewKaryawan" type="button">🧑‍💼 Anak Baru</button>
         </div>
         <div class="search-box">🔍<input id="searchInput" type="text" placeholder="Cari tugas..."></div>
@@ -722,28 +636,21 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
       <div class="cl-head">
         <div>
           <div class="cl-title" id="clDateLabel">Checklist Hari Ini</div>
-          <div class="cl-sub" id="clSub">Jobdesk harian: Advertiser · Marketplace · TikTok Specialist · Affiliate Specialist</div>
+          <div class="cl-sub" id="clSub">Jobdesk harian SPV: Meta · Marketplace · Creative</div>
         </div>
-        <button class="mini-btn" id="btnProblemHistory" type="button">🕘 Riwayat Masalah</button>
         <button class="mini-btn danger" id="btnResetChecklist" type="button">↺ Reset Hari Ini</button>
       </div>
       <div class="cl-progress-wrap">
         <div class="cl-progress-bar"><div class="cl-progress-fill" id="clProgressFill"></div></div>
         <div class="cl-progress-text" id="clProgressText">0 / 0 selesai</div>
       </div>
-      <div id="clProblemSummary"></div>
       <div id="checklistList"></div>
     </div>
 
     <div class="eval-card" id="evalCard" style="display:none;">
+      <div class="field" style="max-width:280px;"><select id="evalFilter" aria-label="Filter jenis evaluasi"></select></div>
       <div id="evalList"></div>
-      <div class="agenda-empty" id="evalEmpty" style="display:none;">Belum ada catatan. Klik "＋ Tambah Catatan" di atas untuk mulai catat mingguan.</div>
-    </div>
-
-    <div class="keu-card" id="keuCard" style="display:none;">
-      <div class="keu-summary" id="keuSummary"></div>
-      <div id="keuList"></div>
-      <div class="agenda-empty" id="keuEmpty" style="display:none;">Belum ada catatan uang. Klik "＋ Tambah Transaksi" di atas untuk mulai catat uang masuk/keluar harian.</div>
+      <div class="agenda-empty" id="evalEmpty" style="display:none;">Belum ada catatan evaluasi. Klik "＋ Tambah Catatan" di atas untuk mulai.</div>
     </div>
 
     <div class="emp-wrap" id="empCard" style="display:none;">
@@ -816,8 +723,8 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
   <div class="drawer">
     <div class="drawer-head">
       <div>
-        <div class="dtitle" id="evalDrawerTitle">📝 Catatan</div>
-        <div class="dsub">Catatan mingguan</div>
+        <div class="dtitle" id="evalDrawerTitle">📝 Catatan Evaluasi</div>
+        <div class="dsub">Isi yang relevan saja</div>
       </div>
       <button class="drawer-close" id="evalDrawerClose">✕</button>
     </div>
@@ -831,59 +738,46 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
             <input type="date" id="eTanggal" required>
           </div>
           <div class="field">
-            <label>Catatan</label>
-            <textarea id="eWhat" placeholder="Tulis catatan bebas untuk minggu ini..." required></textarea>
+            <label>Jenis Evaluasi</label>
+            <select id="eJenis"></select>
+            <div id="eAgenda" style="font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.5;"></div>
+          </div>
+          <div class="field">
+            <label>Peserta</label>
+            <input type="text" id="ePeserta" placeholder="Nama yang dievaluasi / hadir">
+          </div>
+          <div class="field">
+            <label>1. Capaian / angka</label>
+            <textarea id="eCapaian" placeholder="- angka vs target"></textarea>
+          </div>
+          <div class="field">
+            <label>2. Yang berjalan baik</label>
+            <textarea id="eBaik" placeholder="- apa yang berhasil dan caranya"></textarea>
+          </div>
+          <div class="field">
+            <label>3. Kendala</label>
+            <textarea id="eKendala" placeholder="- masalah dan penyebabnya"></textarea>
+          </div>
+          <div class="field">
+            <label>4. Keputusan</label>
+            <textarea id="eKeputusan" placeholder="- yang disepakati"></textarea>
+          </div>
+          <div class="field">
+            <label>5. Tindak lanjut (apa | siapa | batas)</label>
+            <textarea id="eTindak" placeholder="- Ganti creative brand A | Nama | Jumat"></textarea>
+          </div>
+          <div class="field">
+            <label>6. Dibawa ke GM</label>
+            <textarea id="eGM" placeholder="- yang butuh keputusan GM"></textarea>
+          </div>
+          <div class="field">
+            <label>Catatan lain (opsional)</label>
+            <textarea id="eWhat" placeholder="Catatan bebas"></textarea>
           </div>
           <div id="evalFormMsg" class="msg-line"></div>
           <div class="form-actions">
             <button type="button" class="btn btn-ghost" id="btnCancelEvalForm">Batal</button>
             <button type="submit" class="btn btn-primary" id="btnSaveEvalForm">Tambah Catatan</button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ============ DRAWER UANG HARIAN & PENGELUARAN ============ -->
-<div class="overlay" id="keuOverlay">
-  <div class="drawer">
-    <div class="drawer-head">
-      <div>
-        <div class="dtitle" id="keuDrawerTitle">💰 Transaksi</div>
-        <div class="dsub">Uang masuk / pengeluaran harian</div>
-      </div>
-      <button class="drawer-close" id="keuDrawerClose">✕</button>
-    </div>
-    <div class="drawer-body">
-      <div class="form-block" style="border-top:none;padding-top:0;margin-top:0;">
-        <div class="ftitle" id="keuFormTitle">➕ Tambah Transaksi Baru</div>
-        <form id="keuForm">
-          <input type="hidden" id="kId">
-          <div class="field">
-            <label>Tanggal</label>
-            <input type="date" id="kTanggal" required>
-          </div>
-          <div class="field">
-            <label>Tipe</label>
-            <div class="choice-group" id="keuTipeChoice"></div>
-          </div>
-          <div class="field">
-            <label>Kategori</label>
-            <select id="kKategori"></select>
-          </div>
-          <div class="field">
-            <label>Jumlah (Rp)</label>
-            <input type="number" id="kJumlah" min="0" step="1" placeholder="mis. 150000" required>
-          </div>
-          <div class="field">
-            <label>Keterangan (opsional)</label>
-            <textarea id="kKeterangan" placeholder="Detail transaksi, mis. beli di mana / buat apa"></textarea>
-          </div>
-          <div id="keuFormMsg" class="msg-line"></div>
-          <div class="form-actions">
-            <button type="button" class="btn btn-ghost" id="btnCancelKeuForm">Batal</button>
-            <button type="submit" class="btn btn-primary" id="btnSaveKeuForm">Tambah Transaksi</button>
           </div>
         </form>
       </div>
@@ -986,20 +880,7 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
   </div>
 </div>
 
-<!-- ============ DRAWER RIWAYAT MASALAH CHECKLIST ============ -->
-<div class="overlay" id="problemHistoryOverlay">
-  <div class="drawer">
-    <div class="drawer-head">
-      <div>
-        <div class="dtitle">🕘 Riwayat Masalah Checklist</div>
-        <div class="dsub" id="phDrawerSub">Semua masalah dari checklist harian, lintas tanggal</div>
-      </div>
-      <button class="drawer-close" id="phDrawerClose">✕</button>
-    </div>
-    <div class="drawer-body" id="phDrawerBody"></div>
-  </div>
-</div>
-
+<!-- ============ SETTINGS MODAL ============ -->
 <div class="modal-overlay" id="settingsOverlay">
   <div class="modal">
     <h3>⚙️ Pengaturan &amp; Integrasi Google Sheet</h3>
@@ -1015,7 +896,7 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
     <div class="msg-line" id="settingsMsg"></div>
 
     <div class="modal-section-title">📄 Kode Backend (Code.gs)</div>
-    <div class="msub" style="margin-bottom:0;">Belum punya Web App? Buat Google Sheet baru → Extensions → Apps Script → hapus isi default → tempel kode di bawah → Deploy → New deployment → Web app (Execute as: Me, Who has access: Anyone) → salin URL-nya ke kolom di atas. Sheet "ToDo" (tugas harian), "Evaluasi Mingguan" (catatan bebas per tanggal), "Karyawan Baru" (profil anak baru), "Log Karyawan" (log tugas/progress anak baru), "Checklist Masalah" (catatan "Ada Masalah" dari checklist harian), dan "Uang Harian" (transaksi uang masuk/keluar) akan dibuat otomatis, semuanya di spreadsheet yang sama.</div>
+    <div class="msub" style="margin-bottom:0;">Belum punya Web App? Buat Google Sheet baru → Extensions → Apps Script → hapus isi default → tempel kode di bawah → Deploy → New deployment → Web app (Execute as: Me, Who has access: Anyone) → salin URL-nya ke kolom di atas. Sheet "ToDo" (tugas harian), "Evaluasi Mingguan" (catatan bebas per tanggal), "Karyawan Baru" (profil anak baru), dan "Log Karyawan" (log tugas/progress anak baru) akan dibuat otomatis, semuanya di spreadsheet yang sama.</div>
     <pre class="code-box" id="codeGsBox"></pre>
     <button type="button" class="btn btn-ghost" id="btnCopyCode" style="width:100%;justify-content:center;margin-top:9px;">📋 Salin Kode Code.gs</button>
 
@@ -1026,22 +907,6 @@ main{flex:1;min-width:0;padding:30px 34px 60px;}
       <button class="btn btn-primary" id="btnAddKategori" style="flex:1;">＋ Tambah</button>
     </div>
     <div id="kategoriManageList" style="display:flex;flex-direction:column;gap:8px;"></div>
-
-    <div class="modal-section-title">💰 Kelola Kategori Uang Harian</div>
-    <div class="msub" style="margin-bottom:10px;">Tambah atau hapus kategori untuk pencatatan uang masuk & pengeluaran pribadi.</div>
-    <div class="msub" style="margin-bottom:6px;font-weight:700;color:var(--ink);">💵 Kategori Masuk</div>
-    <div class="form-actions" style="margin-bottom:12px;">
-      <input type="text" id="newKeuKategoriMasukInput" placeholder="Nama kategori masuk baru" style="flex:2;background:var(--canvas-2);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;color:var(--ink);outline:none;">
-      <button class="btn btn-primary" id="btnAddKeuKategoriMasuk" style="flex:1;">＋ Tambah</button>
-    </div>
-    <div id="keuKategoriMasukManageList" style="display:flex;flex-direction:column;gap:8px;margin-bottom:16px;"></div>
-
-    <div class="msub" style="margin-bottom:6px;font-weight:700;color:var(--ink);">💸 Kategori Keluar</div>
-    <div class="form-actions" style="margin-bottom:12px;">
-      <input type="text" id="newKeuKategoriKeluarInput" placeholder="Nama kategori keluar baru" style="flex:2;background:var(--canvas-2);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13px;color:var(--ink);outline:none;">
-      <button class="btn btn-primary" id="btnAddKeuKategoriKeluar" style="flex:1;">＋ Tambah</button>
-    </div>
-    <div id="keuKategoriKeluarManageList" style="display:flex;flex-direction:column;gap:8px;"></div>
 
     <div class="modal-section-title">💾 Data Lokal</div>
     <div class="msub" id="localDataInfo" style="margin-bottom:10px;">0 tugas tersimpan di perangkat ini.</div>
@@ -1107,8 +972,7 @@ const CODE_GS = `// ============================================================
 //   Execute as   : Me
 //   Who has access: Anyone
 // Salin URL hasil deploy ke kolom "URL Web App Apps Script" di dashboard.
-// Sheet "ToDo", "Evaluasi Mingguan", "Karyawan Baru", "Log Karyawan", dan
-// "Checklist Masalah" akan dibuat otomatis di spreadsheet
+// Sheet "ToDo" dan "Evaluasi Mingguan" akan dibuat otomatis di spreadsheet
 // yang sama.
 // ============================================================
 
@@ -1123,12 +987,6 @@ var EMP_HEADERS = ['ID','Nama','Posisi','Divisi','TanggalMulai','Status','Catata
 
 var LOG_SHEET_NAME = 'Log Karyawan';
 var LOG_HEADERS = ['ID','KaryawanID','Tanggal','Tugas','Alasan','Progress','Catatan'];
-
-var PROBLEM_SHEET_NAME = 'Checklist Masalah';
-var PROBLEM_HEADERS = ['ID','Tanggal','Section','Item','Catatan','Status'];
-
-var KEU_SHEET_NAME = 'Uang Harian';
-var KEU_HEADERS = ['ID','Tanggal','Tipe','Kategori','Jumlah','Keterangan'];
 
 function getSheet_(){
   var ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -1174,42 +1032,16 @@ function getLogSheet_(){
   return sh;
 }
 
-function getProblemSheet_(){
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
-  var sh = ss.getSheetByName(PROBLEM_SHEET_NAME);
-  if (!sh){
-    sh = ss.insertSheet(PROBLEM_SHEET_NAME);
-    sh.appendRow(PROBLEM_HEADERS);
-    sh.setFrozenRows(1);
-  }
-  return sh;
-}
-
-function getKeuSheet_(){
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
-  var sh = ss.getSheetByName(KEU_SHEET_NAME);
-  if (!sh){
-    sh = ss.insertSheet(KEU_SHEET_NAME);
-    sh.appendRow(KEU_HEADERS);
-    sh.setFrozenRows(1);
-  }
-  return sh;
-}
-
 function doGet(e){
   var sh = getSheet_();
   var shEval = getEvalSheet_();
   var shEmp = getEmpSheet_();
   var shLog = getLogSheet_();
-  var shProblem = getProblemSheet_();
-  var shKeu = getKeuSheet_();
   return jsonOutput({
     tasks: sheetToObjects_(sh),
     evals: sheetToObjects_(shEval),
     employees: sheetToObjects_(shEmp),
-    logs: sheetToObjects_(shLog),
-    problems: sheetToObjects_(shProblem),
-    keuangan: sheetToObjects_(shKeu)
+    logs: sheetToObjects_(shLog)
   });
 }
 
@@ -1234,14 +1066,6 @@ function doPost(e){
       var shLog = getLogSheet_();
       if (data.type === 'upsert') upsertLog_(shLog, data);
       else if (data.type === 'delete') deleteLog_(shLog, data);
-    } else if (data.sheet === 'checklistmasalah'){
-      var shProblem = getProblemSheet_();
-      if (data.type === 'upsert') upsertProblem_(shProblem, data);
-      else if (data.type === 'delete') deleteProblem_(shProblem, data);
-    } else if (data.sheet === 'keuangan'){
-      var shKeu = getKeuSheet_();
-      if (data.type === 'upsert') upsertKeu_(shKeu, data);
-      else if (data.type === 'delete') deleteKeu_(shKeu, data);
     } else {
       var sh = getSheet_();
       if (data.type === 'upsert') upsertTask_(sh, data);
@@ -1383,56 +1207,6 @@ function deleteLog_(sh, data){
       return;
     }
   }
-}
-
-// Upsert catatan masalah checklist berdasarkan ID (gabungan tanggal + id item)
-function upsertProblem_(sh, data){
-  var rows = sh.getDataRange().getValues();
-  var id = String(data.id).trim();
-  var rowValues = [data.id, data.tanggal, data.section, data.item, data.catatan, data.status];
-  for (var i = 1; i < rows.length; i++){
-    if (String(rows[i][0]).trim() === id){
-      sh.getRange(i + 1, 1, 1, PROBLEM_HEADERS.length).setValues([rowValues]);
-      return;
-    }
-  }
-  sh.appendRow(rowValues);
-}
-
-function deleteProblem_(sh, data){
-  var rows = sh.getDataRange().getValues();
-  var id = String(data.id).trim();
-  for (var i = 1; i < rows.length; i++){
-    if (String(rows[i][0]).trim() === id){
-      sh.deleteRow(i + 1);
-      return;
-    }
-  }
-}
-
-// Upsert transaksi uang harian berdasarkan ID
-function upsertKeu_(sh, data){
-  var rows = sh.getDataRange().getValues();
-  var id = String(data.id).trim();
-  var rowValues = [data.id, data.tanggal, data.tipe, data.kategori, data.jumlah, data.keterangan];
-  for (var i = 1; i < rows.length; i++){
-    if (String(rows[i][0]).trim() === id){
-      sh.getRange(i + 1, 1, 1, KEU_HEADERS.length).setValues([rowValues]);
-      return;
-    }
-  }
-  sh.appendRow(rowValues);
-}
-
-function deleteKeu_(sh, data){
-  var rows = sh.getDataRange().getValues();
-  var id = String(data.id).trim();
-  for (var i = 1; i < rows.length; i++){
-    if (String(rows[i][0]).trim() === id){
-      sh.deleteRow(i + 1);
-      return;
-    }
-  }
 }`;
 
 /* ============ CONFIG ============ */
@@ -1448,27 +1222,18 @@ const EMP_STATUS_LIST = ['Onboarding','Probation','Aktif'];
 const EMP_STATUS_COLOR = { Onboarding:'#3E92CC', Probation:'#F2B134', Aktif:'#2BAE66' };
 const LOG_PROGRESS_LIST = ['Belum','Proses','Selesai'];
 
-/* ===== Uang Harian & Pengeluaran ===== */
-const KEU_TIPE_LIST = ['Masuk','Keluar'];
-const KEU_TIPE_COLOR = { Masuk:'#2BAE66', Keluar:'#E0546B' };
-const KEU_KATEGORI_MASUK = ['Gaji','Bonus/THR','Penghasilan Sampingan/Freelance','Transfer dari Keluarga','Hasil Investasi','Lainnya'];
-const KEU_KATEGORI_KELUAR = ['Makan & Minum','Transportasi/BBM','Tagihan (Listrik/Internet/Pulsa)','Belanja Kebutuhan','Cicilan/Utang','Hiburan/Jajan','Kesehatan','Nabung/Investasi','Lainnya'];
-
 /* ============ STATE ============ */
 let TASKS = [];
 let EVALS = [];
 let EMPLOYEES = [];
 let EMPLOGS = [];
-let PROBLEMS = []; // catatan "Ada Masalah" dari checklist harian, id = tanggal + '__' + itemId
-let KEUANGAN = []; // transaksi uang masuk/keluar harian
-let editingKeuId = null;
 let editingEvalId = null;
 let editingEmpId = null;
 let editingLogId = null;
 let openLogEmpId = null;   // id karyawan yang drawer form log-nya lagi kebuka
 let expandedEmpIds = new Set(); // kartu karyawan yang log-nya lagi dibuka
 let selectedEmpIds = new Set(); // kartu karyawan yang dicentang untuk diekspor ke PDF
-let deletingKind = 'task'; // 'task' | 'eval' | 'employee' | 'log' | 'keu' — dipakai modal konfirmasi hapus
+let deletingKind = 'task'; // 'task' | 'eval' | 'employee' | 'log' — dipakai modal konfirmasi hapus
 let today = new Date();
 let viewYear = today.getFullYear();
 let viewMonth = today.getMonth();
@@ -1496,12 +1261,7 @@ function genId(){ return 't_' + Date.now() + '_' + Math.random().toString(36).sl
 function genEvalId(){ return 'e_' + Date.now() + '_' + Math.random().toString(36).slice(2,7); }
 function genEmpId(){ return 'm_' + Date.now() + '_' + Math.random().toString(36).slice(2,7); }
 function genLogId(){ return 'l_' + Date.now() + '_' + Math.random().toString(36).slice(2,7); }
-function genKeuId(){ return 'k_' + Date.now() + '_' + Math.random().toString(36).slice(2,7); }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-function fmtRupiah(n){
-  const num = Math.round(Number(n) || 0);
-  return 'Rp ' + num.toLocaleString('id-ID');
-}
 
 function toast(msg){
   const t = document.getElementById('toast');
@@ -1551,24 +1311,6 @@ function loadLogLocalCache(){
     const raw = localStorage.getItem('todoEmpLogs');
     if (raw) EMPLOGS = JSON.parse(raw);
   }catch(e){ EMPLOGS = []; }
-}
-function saveProblemsLocalCache(){
-  try{ localStorage.setItem('todoChecklistProblems', JSON.stringify(PROBLEMS)); }catch(e){}
-}
-function loadProblemsLocalCache(){
-  try{
-    const raw = localStorage.getItem('todoChecklistProblems');
-    if (raw) PROBLEMS = JSON.parse(raw);
-  }catch(e){ PROBLEMS = []; }
-}
-function saveKeuLocalCache(){
-  try{ localStorage.setItem('todoKeuangan', JSON.stringify(KEUANGAN)); }catch(e){}
-}
-function loadKeuLocalCache(){
-  try{
-    const raw = localStorage.getItem('todoKeuangan');
-    if (raw) KEUANGAN = JSON.parse(raw);
-  }catch(e){ KEUANGAN = []; }
 }
 function getAppsScriptUrl(){ return document.getElementById('gasUrl').value.trim(); }
 function saveAppsScriptUrl(){
@@ -1629,78 +1371,6 @@ document.getElementById('btnAddKategori').onclick = ()=>{
   renderKategoriManageList();
   renderKategoriFilters();
   renderCalendar(); renderNodateCard(); if (viewMode==='list') renderAgenda();
-  toast('Kategori ditambahkan');
-};
-
-/* ===== Kelola kategori Uang Harian (Masuk/Keluar) ===== */
-function loadKeuKategoriLists(){
-  try{
-    const rawM = localStorage.getItem('todoKeuKategoriMasuk');
-    if (rawM){
-      const arr = JSON.parse(rawM);
-      if (Array.isArray(arr) && arr.length){ KEU_KATEGORI_MASUK.length = 0; arr.forEach(k=> KEU_KATEGORI_MASUK.push(k)); }
-    }
-  }catch(e){}
-  try{
-    const rawK = localStorage.getItem('todoKeuKategoriKeluar');
-    if (rawK){
-      const arr = JSON.parse(rawK);
-      if (Array.isArray(arr) && arr.length){ KEU_KATEGORI_KELUAR.length = 0; arr.forEach(k=> KEU_KATEGORI_KELUAR.push(k)); }
-    }
-  }catch(e){}
-}
-function saveKeuKategoriMasuk(){ try{ localStorage.setItem('todoKeuKategoriMasuk', JSON.stringify(KEU_KATEGORI_MASUK)); }catch(e){} }
-function saveKeuKategoriKeluar(){ try{ localStorage.setItem('todoKeuKategoriKeluar', JSON.stringify(KEU_KATEGORI_KELUAR)); }catch(e){} }
-
-function renderKeuKategoriManageList(list, elId, saveFn){
-  const box = document.getElementById(elId);
-  if (!list.length){
-    box.innerHTML = '<div class="msub" style="margin:0;">Belum ada kategori. Tambahkan minimal satu di atas.</div>';
-    return;
-  }
-  box.innerHTML = list.map(k=>`
-    <div style="display:flex;align-items:center;justify-content:space-between;background:var(--canvas-2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;">
-      <span style="font-size:12.5px;font-weight:600;color:var(--ink);">${esc(k)}</span>
-      <button class="mini-btn danger" data-delkeukat="${esc(k)}">🗑️ Hapus</button>
-    </div>
-  `).join('');
-  box.querySelectorAll('[data-delkeukat]').forEach(btn=>{
-    btn.onclick = ()=>{
-      const name = btn.dataset.delkeukat;
-      if (list.length <= 1){ toast('Minimal harus ada 1 kategori tersisa'); return; }
-      if (!confirm(`Hapus kategori "${name}"? Transaksi yang sudah memakai kategori ini tidak ikut terhapus.`)) return;
-      const idx = list.indexOf(name);
-      if (idx > -1) list.splice(idx,1);
-      saveFn();
-      renderKeuKategoriManageList(list, elId, saveFn);
-      toast('Kategori dihapus');
-    };
-  });
-}
-function renderKeuKategoriManageLists(){
-  renderKeuKategoriManageList(KEU_KATEGORI_MASUK, 'keuKategoriMasukManageList', saveKeuKategoriMasuk);
-  renderKeuKategoriManageList(KEU_KATEGORI_KELUAR, 'keuKategoriKeluarManageList', saveKeuKategoriKeluar);
-}
-document.getElementById('btnAddKeuKategoriMasuk').onclick = ()=>{
-  const input = document.getElementById('newKeuKategoriMasukInput');
-  const name = input.value.trim();
-  if (!name){ toast('Nama kategori tidak boleh kosong'); return; }
-  if (KEU_KATEGORI_MASUK.some(k=> k.toLowerCase()===name.toLowerCase())){ toast('Kategori sudah ada'); return; }
-  KEU_KATEGORI_MASUK.push(name);
-  saveKeuKategoriMasuk();
-  input.value = '';
-  renderKeuKategoriManageList(KEU_KATEGORI_MASUK, 'keuKategoriMasukManageList', saveKeuKategoriMasuk);
-  toast('Kategori ditambahkan');
-};
-document.getElementById('btnAddKeuKategoriKeluar').onclick = ()=>{
-  const input = document.getElementById('newKeuKategoriKeluarInput');
-  const name = input.value.trim();
-  if (!name){ toast('Nama kategori tidak boleh kosong'); return; }
-  if (KEU_KATEGORI_KELUAR.some(k=> k.toLowerCase()===name.toLowerCase())){ toast('Kategori sudah ada'); return; }
-  KEU_KATEGORI_KELUAR.push(name);
-  saveKeuKategoriKeluar();
-  input.value = '';
-  renderKeuKategoriManageList(KEU_KATEGORI_KELUAR, 'keuKategoriKeluarManageList', saveKeuKategoriKeluar);
   toast('Kategori ditambahkan');
 };
 
@@ -1862,10 +1532,68 @@ function formatWeekLabel(info){
   return 'Minggu ke-' + info.week + ' · ' + moStr + '–' + suStr;
 }
 
+const EVAL_JENIS = {
+  'Staf Marketplace': 'Senin. Tiap staf: angka pekan lalu, 1 hal berhasil, 1 hambatan. Buat 1–2 tindak lanjut per staf, batas Jumat.',
+  'Leader Meta': 'Selasa. Angka divisi, staf yang butuh perhatian, pelanggaran disiplin, 1–2 prioritas pekan ini.',
+  'Leader Creative': 'Selasa. Konten siap tayang vs kebutuhan, konten winning, request tertahan, 1–2 prioritas.',
+  'GM, MO, HRD': 'Rabu. Rekap per divisi, kebutuhan orang/alat/anggaran, catat keputusan GM.',
+  'Lainnya': ''
+};
+const EVAL_BAGIAN = [['eCapaian','CAPAIAN'],['eBaik','BERJALAN BAIK'],['eKendala','KENDALA'],['eKeputusan','KEPUTUSAN'],['eTindak','TINDAK LANJUT'],['eGM','DIBAWA KE GM'],['eWhat','CATATAN LAIN']];
+
+// Disimpan sebagai teks berjudul di kolom "Catatan" yang sama, jadi Code.gs tidak perlu diubah.
+function parseEval(text){
+  const out = { jenis:'Lainnya', peserta:'', isi:{} };
+  const lines = String(text||'').split(/\r?\n/);
+  if (!/^Jenis: /.test(lines[0])){ out.isi.eWhat = String(text||''); return out; }
+  out.jenis = lines[0].slice(7).trim();
+  let cur = null;
+  lines.slice(1).forEach(line=>{
+    const head = EVAL_BAGIAN.find(b=> line === b[1] + ':');
+    if (head){ cur = head[0]; out.isi[cur] = ''; }
+    else if (cur) out.isi[cur] += line + '\n';
+    else if (/^Peserta: /.test(line)) out.peserta = line.slice(9);
+  });
+  Object.keys(out.isi).forEach(k=> out.isi[k] = out.isi[k].trim());
+  return out;
+}
+function buildEval(){
+  const val = id=> document.getElementById(id).value.trim();
+  const isi = EVAL_BAGIAN.filter(b=> val(b[0])).map(b=> b[1] + ':\n' + val(b[0]));
+  if (!isi.length) return '';
+  const head = 'Jenis: ' + val('eJenis') + (val('ePeserta') ? '\nPeserta: ' + val('ePeserta') : '');
+  return [head].concat(isi).join('\n\n');
+}
+function showEvalAgenda(){
+  document.getElementById('eAgenda').textContent = EVAL_JENIS[document.getElementById('eJenis').value] || '';
+}
+function setEvalFields(p){
+  document.getElementById('eJenis').value = EVAL_JENIS.hasOwnProperty(p.jenis) ? p.jenis : 'Lainnya';
+  document.getElementById('ePeserta').value = p.peserta;
+  EVAL_BAGIAN.forEach(b=> document.getElementById(b[0]).value = p.isi[b[0]] || '');
+  showEvalAgenda();
+}
+function evalBodyHTML(p){
+  return EVAL_BAGIAN.filter(b=> p.isi[b[0]]).map(b=>
+    `<div class="eval-wswn"><div style="font-size:10.5px;font-weight:700;color:var(--muted);margin-bottom:3px;">${b[1]}</div><div class="txt">${esc(p.isi[b[0]])}</div></div>`).join('');
+}
+function copyEval(id){
+  const ev = EVALS.find(x=>x.id===id);
+  if (!ev) return;
+  navigator.clipboard.writeText('Evaluasi ' + ev.tanggal + '\n' + ev.what)
+    .then(()=> toast('Catatan disalin'), ()=> toast('Gagal menyalin'));
+}
+document.getElementById('eJenis').innerHTML = Object.keys(EVAL_JENIS).map(j=>`<option>${j}</option>`).join('');
+document.getElementById('evalFilter').innerHTML = '<option value="">Semua jenis evaluasi</option>' + Object.keys(EVAL_JENIS).map(j=>`<option>${j}</option>`).join('');
+document.getElementById('eJenis').onchange = showEvalAgenda;
+document.getElementById('evalFilter').onchange = ()=> renderEvalView();
+
 function renderEvalView(){
   const wrap = document.getElementById('evalList');
   const emptyEl = document.getElementById('evalEmpty');
-  if (!EVALS.length){
+  const filter = document.getElementById('evalFilter').value;
+  const shown = EVALS.filter(ev=> !filter || parseEval(ev.what).jenis === filter);
+  if (!shown.length){
     wrap.innerHTML = '';
     emptyEl.style.display = 'block';
     return;
@@ -1873,7 +1601,7 @@ function renderEvalView(){
   emptyEl.style.display = 'none';
 
   const groups = {};
-  EVALS.forEach(ev=>{
+  shown.forEach(ev=>{
     const info = getISOWeekInfo(ev.tanggal);
     if (!groups[info.key]) groups[info.key] = { info, items: [] };
     groups[info.key].items.push(ev);
@@ -1882,19 +1610,19 @@ function renderEvalView(){
 
   wrap.innerHTML = groupList.map(g=>{
     const items = g.items.slice().sort((a,b)=> (b.tanggal||'').localeCompare(a.tanggal||''));
-    const rows = items.map(ev=>`
+    const rows = items.map(ev=>{ const p = parseEval(ev.what); return `
       <div class="eval-entry" data-id="${esc(ev.id)}">
         <div class="eval-entry-top">
+          <div style="font-weight:700;font-size:13px;color:var(--ink);">${esc(p.jenis)}${p.peserta ? ' · ' + esc(p.peserta) : ''}</div>
           <div style="font-size:11px;color:var(--muted);">${esc(ev.tanggal||'')}</div>
         </div>
-        <div class="eval-wswn">
-          <div class="txt">${esc(ev.what||'—')}</div>
-        </div>
+        ${evalBodyHTML(p)}
         <div class="ticket-actions">
           <button class="mini-btn" data-editeval="${esc(ev.id)}">✏️ Edit</button>
+          <button class="mini-btn" data-copyeval="${esc(ev.id)}">📋 Salin</button>
           <button class="mini-btn danger" data-deleval="${esc(ev.id)}">🗑️ Hapus</button>
         </div>
-      </div>`).join('');
+      </div>`; }).join('');
     return `
       <div class="eval-week-group">
         <div class="eval-week-head">
@@ -1905,6 +1633,7 @@ function renderEvalView(){
       </div>`;
   }).join('');
 
+  wrap.querySelectorAll('[data-copyeval]').forEach(b=> b.onclick = ()=> copyEval(b.dataset.copyeval));
   wrap.querySelectorAll('[data-editeval]').forEach(b=> b.onclick = ()=> openEvalDrawer(b.dataset.editeval));
   wrap.querySelectorAll('[data-deleval]').forEach(b=> b.onclick = ()=> confirmDeleteEval(b.dataset.deleval));
 }
@@ -1915,7 +1644,9 @@ function resetEvalFormFields(){
   document.getElementById('btnSaveEvalForm').textContent = 'Tambah Catatan';
   document.getElementById('eId').value = '';
   document.getElementById('eTanggal').value = todayISO();
-  document.getElementById('eWhat').value = '';
+  // jenis otomatis mengikuti jadwal evaluasi hari ini
+  const jenis = { 1:'Staf Marketplace', 2:'Leader Meta', 3:'GM, MO, HRD' }[new Date().getDay()] || 'Lainnya';
+  setEvalFields({ jenis, peserta:'', isi:{} });
   document.getElementById('evalFormMsg').textContent = '';
 }
 function fillEvalFormForEdit(id){
@@ -1926,7 +1657,7 @@ function fillEvalFormForEdit(id){
   document.getElementById('btnSaveEvalForm').textContent = 'Simpan Perubahan';
   document.getElementById('eId').value = ev.id;
   document.getElementById('eTanggal').value = ev.tanggal || todayISO();
-  document.getElementById('eWhat').value = ev.what || '';
+  setEvalFields(parseEval(ev.what));
   document.getElementById('evalFormMsg').textContent = '';
 }
 function openEvalDrawer(id){
@@ -1986,13 +1717,13 @@ function setupAutoBulletList(textareaId){
     }
   });
 }
-setupAutoBulletList('eWhat');
+EVAL_BAGIAN.forEach(b=> setupAutoBulletList(b[0]));
 
 document.getElementById('evalForm').addEventListener('submit', function(e){
   e.preventDefault();
-  const what = document.getElementById('eWhat').value.trim();
+  const what = buildEval();
   const msgEl = document.getElementById('evalFormMsg');
-  if (!what){ msgEl.textContent = 'Kolom "Catatan" wajib diisi'; msgEl.style.color = '#E0546B'; return; }
+  if (!what){ msgEl.textContent = 'Isi minimal satu bagian catatan'; msgEl.style.color = '#E0546B'; return; }
 
   const tanggal = document.getElementById('eTanggal').value || todayISO();
   lastLocalEditAt = Date.now();
@@ -2022,175 +1753,7 @@ function confirmDeleteEval(id){
   if (!ev) return;
   deletingId = id;
   deletingKind = 'eval';
-  document.getElementById('deleteMsub').textContent = 'Catatan "' + (ev.what||'').slice(0,60) + '" akan dihapus permanen dari daftar dan spreadsheet.';
-  document.getElementById('deleteOverlay').classList.add('open');
-}
-
-/* ============ UANG HARIAN & PENGELUARAN ============ */
-function populateKeuKategoriSelect(tipe, selected){
-  const list = tipe === 'Masuk' ? KEU_KATEGORI_MASUK : KEU_KATEGORI_KELUAR;
-  const sel = list.includes(selected) ? selected : list[0];
-  document.getElementById('kKategori').innerHTML = list.map(k=>
-    `<option value="${esc(k)}" ${k===sel?'selected':''}>${esc(k)}</option>`
-  ).join('');
-}
-
-function renderKeuTipeChoice(selected){
-  const box = document.getElementById('keuTipeChoice');
-  box.innerHTML = KEU_TIPE_LIST.map(v=>`
-    <div class="choice-opt ${v===selected?'active':''}" data-value="${esc(v)}"
-         style="${v===selected?`background:${KEU_TIPE_COLOR[v]};`:''}">${v==='Masuk'?'💵 Masuk':'💸 Keluar'}</div>
-  `).join('');
-  box.querySelectorAll('.choice-opt').forEach(el=>{
-    el.onclick = ()=>{
-      box.querySelectorAll('.choice-opt').forEach(o=>{ o.classList.remove('active'); o.style.background=''; });
-      el.classList.add('active');
-      el.style.background = KEU_TIPE_COLOR[el.dataset.value];
-      box.dataset.selected = el.dataset.value;
-      populateKeuKategoriSelect(el.dataset.value, null);
-    };
-  });
-  box.dataset.selected = selected;
-}
-
-function renderKeuView(){
-  const wrap = document.getElementById('keuList');
-  const emptyEl = document.getElementById('keuEmpty');
-  const summaryEl = document.getElementById('keuSummary');
-
-  if (!KEUANGAN.length){
-    wrap.innerHTML = '';
-    emptyEl.style.display = 'block';
-    summaryEl.innerHTML = '';
-    return;
-  }
-  emptyEl.style.display = 'none';
-
-  const totalMasuk = KEUANGAN.filter(k=>k.tipe==='Masuk').reduce((s,k)=> s + (Number(k.jumlah)||0), 0);
-  const totalKeluar = KEUANGAN.filter(k=>k.tipe==='Keluar').reduce((s,k)=> s + (Number(k.jumlah)||0), 0);
-  const saldo = totalMasuk - totalKeluar;
-  summaryEl.innerHTML = `
-    <div class="keu-summary-box masuk"><div class="lbl">Total Masuk</div><div class="val">${fmtRupiah(totalMasuk)}</div></div>
-    <div class="keu-summary-box keluar"><div class="lbl">Total Keluar</div><div class="val">${fmtRupiah(totalKeluar)}</div></div>
-    <div class="keu-summary-box saldo"><div class="lbl">Saldo Keseluruhan</div><div class="val">${fmtRupiah(saldo)}</div></div>
-  `;
-
-  const groups = {};
-  KEUANGAN.forEach(k=>{
-    const key = k.tanggal || '—';
-    if (!groups[key]) groups[key] = [];
-    groups[key].push(k);
-  });
-  const dateKeys = Object.keys(groups).sort((a,b)=> b.localeCompare(a));
-
-  wrap.innerHTML = dateKeys.map(dateStr=>{
-    const items = groups[dateStr].slice().sort((a,b)=> (b.id||'').localeCompare(a.id||''));
-    const dayMasuk = items.filter(k=>k.tipe==='Masuk').reduce((s,k)=> s + (Number(k.jumlah)||0), 0);
-    const dayKeluar = items.filter(k=>k.tipe==='Keluar').reduce((s,k)=> s + (Number(k.jumlah)||0), 0);
-    let dateLabel = dateStr;
-    const dObj = new Date(dateStr + 'T00:00:00');
-    if (!isNaN(dObj.getTime())) dateLabel = HARI[dObj.getDay()] + ', ' + dObj.getDate() + ' ' + BULAN[dObj.getMonth()] + ' ' + dObj.getFullYear();
-    const rows = items.map(k=>`
-      <div class="keu-entry" data-id="${esc(k.id)}">
-        <div class="keu-entry-top">
-          <div class="keu-badge ${k.tipe==='Masuk'?'masuk':'keluar'}">${k.tipe==='Masuk'?'💵 Masuk':'💸 Keluar'}</div>
-          <div class="keu-jumlah ${k.tipe==='Masuk'?'masuk':'keluar'}">${k.tipe==='Masuk'?'+':'-'}${fmtRupiah(k.jumlah)}</div>
-        </div>
-        <div class="keu-kategori">${esc(k.kategori||'—')}</div>
-        ${k.keterangan ? `<div class="keu-ket">${esc(k.keterangan)}</div>` : ''}
-        <div class="ticket-actions">
-          <button class="mini-btn" data-editkeu="${esc(k.id)}">✏️ Edit</button>
-          <button class="mini-btn danger" data-delkeu="${esc(k.id)}">🗑️ Hapus</button>
-        </div>
-      </div>`).join('');
-    return `
-      <div class="keu-day-group">
-        <div class="keu-day-head">
-          <div class="d">${esc(dateLabel)}</div>
-          <div class="totals"><span class="in">+${fmtRupiah(dayMasuk)}</span><span class="out">-${fmtRupiah(dayKeluar)}</span></div>
-        </div>
-        ${rows}
-      </div>`;
-  }).join('');
-
-  wrap.querySelectorAll('[data-editkeu]').forEach(b=> b.onclick = ()=> openKeuDrawer(b.dataset.editkeu));
-  wrap.querySelectorAll('[data-delkeu]').forEach(b=> b.onclick = ()=> confirmDeleteKeu(b.dataset.delkeu));
-}
-
-function resetKeuFormFields(){
-  editingKeuId = null;
-  document.getElementById('keuFormTitle').textContent = '➕ Tambah Transaksi Baru';
-  document.getElementById('btnSaveKeuForm').textContent = 'Tambah Transaksi';
-  document.getElementById('kId').value = '';
-  document.getElementById('kTanggal').value = todayISO();
-  renderKeuTipeChoice('Keluar');
-  populateKeuKategoriSelect('Keluar', null);
-  document.getElementById('kJumlah').value = '';
-  document.getElementById('kKeterangan').value = '';
-  document.getElementById('keuFormMsg').textContent = '';
-}
-function fillKeuFormForEdit(id){
-  const k = KEUANGAN.find(x=>x.id===id);
-  if (!k) return;
-  editingKeuId = id;
-  document.getElementById('keuFormTitle').textContent = '✏️ Edit Transaksi';
-  document.getElementById('btnSaveKeuForm').textContent = 'Simpan Perubahan';
-  document.getElementById('kId').value = k.id;
-  document.getElementById('kTanggal').value = k.tanggal || todayISO();
-  renderKeuTipeChoice(k.tipe || 'Keluar');
-  populateKeuKategoriSelect(k.tipe || 'Keluar', k.kategori);
-  document.getElementById('kJumlah').value = k.jumlah || '';
-  document.getElementById('kKeterangan').value = k.keterangan || '';
-  document.getElementById('keuFormMsg').textContent = '';
-}
-function openKeuDrawer(id){
-  document.getElementById('keuOverlay').classList.add('open');
-  if (id) fillKeuFormForEdit(id);
-  else resetKeuFormFields();
-}
-function closeKeuDrawer(){
-  document.getElementById('keuOverlay').classList.remove('open');
-  editingKeuId = null;
-}
-document.getElementById('keuForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  const msgEl = document.getElementById('keuFormMsg');
-  const tipe = document.getElementById('keuTipeChoice').dataset.selected || 'Keluar';
-  const kategori = document.getElementById('kKategori').value;
-  const jumlahRaw = document.getElementById('kJumlah').value;
-  const jumlah = Number(jumlahRaw);
-  if (!jumlahRaw || isNaN(jumlah) || jumlah <= 0){ msgEl.textContent = 'Kolom "Jumlah" wajib diisi dengan angka lebih dari 0'; msgEl.style.color = '#E0546B'; return; }
-
-  const tanggal = document.getElementById('kTanggal').value || todayISO();
-  const keterangan = document.getElementById('kKeterangan').value.trim();
-  lastLocalEditAt = Date.now();
-
-  let k;
-  if (editingKeuId){
-    k = KEUANGAN.find(x=>x.id===editingKeuId);
-    k.tanggal = tanggal; k.tipe = tipe; k.kategori = kategori; k.jumlah = jumlah; k.keterangan = keterangan;
-    toast('Transaksi diperbarui');
-  } else {
-    k = { id: genKeuId(), tanggal, tipe, kategori, jumlah, keterangan };
-    KEUANGAN.push(k);
-    toast('Transaksi ditambahkan');
-  }
-  saveKeuLocalCache();
-  renderKeuView();
-  closeKeuDrawer();
-  pushToSheet({ sheet:'keuangan', type:'upsert', id:k.id, tanggal:k.tanggal, tipe:k.tipe, kategori:k.kategori, jumlah:k.jumlah, keterangan:k.keterangan });
-});
-document.getElementById('btnCancelKeuForm').onclick = closeKeuDrawer;
-document.getElementById('keuDrawerClose').onclick = closeKeuDrawer;
-document.getElementById('keuOverlay').addEventListener('click', (e)=>{
-  if (e.target.id === 'keuOverlay') closeKeuDrawer();
-});
-function confirmDeleteKeu(id){
-  const k = KEUANGAN.find(x=>x.id===id);
-  if (!k) return;
-  deletingId = id;
-  deletingKind = 'keu';
-  document.getElementById('deleteMsub').textContent = 'Transaksi "' + (k.kategori||'') + ' — ' + fmtRupiah(k.jumlah) + '" akan dihapus permanen dari daftar dan spreadsheet.';
+  document.getElementById('deleteMsub').textContent = 'Catatan "' + (ev.what||'').replace(/\s+/g,' ').slice(0,60) + '" akan dihapus permanen dari daftar dan spreadsheet.';
   document.getElementById('deleteOverlay').classList.add('open');
 }
 
@@ -2628,155 +2191,118 @@ function setViewMode(mode){
   document.getElementById('agendaCard').style.display = mode === 'list' ? '' : 'none';
   document.getElementById('checklistCard').style.display = mode === 'checklist' ? '' : 'none';
   document.getElementById('evalCard').style.display = mode === 'evaluasi' ? '' : 'none';
-  document.getElementById('keuCard').style.display = mode === 'keuangan' ? '' : 'none';
   document.getElementById('empCard').style.display = mode === 'karyawan' ? '' : 'none';
   document.getElementById('nodateCard').style.display = mode === 'karyawan' ? 'none' : '';
   document.getElementById('btnViewCalendar').classList.toggle('active', mode === 'calendar');
   document.getElementById('btnViewList').classList.toggle('active', mode === 'list');
   document.getElementById('btnViewChecklist').classList.toggle('active', mode === 'checklist');
   document.getElementById('btnViewEval').classList.toggle('active', mode === 'evaluasi');
-  document.getElementById('btnViewKeuangan').classList.toggle('active', mode === 'keuangan');
   document.getElementById('btnViewKaryawan').classList.toggle('active', mode === 'karyawan');
   const addBtn = document.getElementById('btnAddToday');
-  if (addBtn) addBtn.textContent = mode === 'evaluasi' ? '＋ Tambah Catatan' : (mode === 'karyawan' ? '＋ Tambah Karyawan' : (mode === 'keuangan' ? '＋ Tambah Transaksi' : '＋ Tambah Tugas'));
+  if (addBtn) addBtn.textContent = mode === 'evaluasi' ? '＋ Tambah Catatan' : (mode === 'karyawan' ? '＋ Tambah Karyawan' : '＋ Tambah Tugas');
   if (mode === 'list') renderAgenda();
   if (mode === 'checklist') renderChecklist();
   if (mode === 'evaluasi') renderEvalView();
-  if (mode === 'keuangan') renderKeuView();
   if (mode === 'karyawan') renderKaryawanView();
 }
 document.getElementById('btnViewCalendar').onclick = ()=> setViewMode('calendar');
 document.getElementById('btnViewList').onclick = ()=> setViewMode('list');
 document.getElementById('btnViewChecklist').onclick = ()=> setViewMode('checklist');
 document.getElementById('btnViewEval').onclick = ()=> setViewMode('evaluasi');
-document.getElementById('btnViewKeuangan').onclick = ()=> setViewMode('keuangan');
 document.getElementById('btnViewKaryawan').onclick = ()=> setViewMode('karyawan');
 document.getElementById('nodateCard').onclick = ()=> openDrawer('');
 
-/* ============ CHECKLIST HARIAN (jobdesk leader marketing) ============ */
-/* Senin–Jumat: 08.00–16.30 */
-const WEEKDAY_TEMPLATE = [
-  { time:'08.00–08.45', title:'Morning Check — Advertiser Meta', items:[
-    { label:'Cek approval status iklan baru semalam', desc:'Pastikan tidak ada iklan yang stuck "In Review" atau kena disapprove tanpa disadari.' },
-    { label:'Cek spend semalam vs budget (indikasi overspend/budget nganggur)', desc:'Bandingkan realisasi spend semalam dengan budget harian yang di-set.' },
-    { label:'Cek delivery campaign yang nge-drop tiba-tiba (tanda disapprove/limited)', desc:'Delivery yang tiba-tiba turun drastis biasanya tanda ada masalah policy/limited audience.' },
-    { label:'Cek CPA/ROAS/CTR harian dibanding target', desc:'Lihat metrik utama harian, tandai campaign yang jauh meleset dari target.' },
-    { label:'Pause/ganti creative yang frequency tinggi tapi CTR turun', desc:'Frequency tinggi + CTR turun = tanda audience mulai jenuh (ad fatigue).' },
-    { label:'Rekap: spend, leads/purchase, CPA, ROAS harian → sheet', desc:'Catat angka-angka penting hari ini ke sheet tracking harian.' }
-  ]},
-  { time:'08.45–09.45', title:'Marketplace Check (Shopee, Lazada, TikTok Shop)', items:[
-    { label:'Cek chat masuk & response rate tiap toko', desc:'Pastikan tidak ada chat calon pembeli yang telat dibalas, jaga response rate tetap tinggi.' },
-    { label:'Cek stok kritis SKU laris (cegah OOS saat ads masih jalan)', desc:'SKU laris yang stoknya menipis harus segera direstock sebelum kehabisan (out of stock).' },
-    { label:'Cek performa iklan marketplace (Shopee Ads, Lazada Sponsored, TikTok Ads)', desc:'Lihat ROAS/spend tiap platform, matikan iklan yang boncos.' },
-    { label:'Cek review/rating baru & komplain yang butuh fast response', desc:'Tanggapi review negatif atau komplain secepatnya sebelum berdampak ke rating toko.' },
-    { label:'Rekap: omzet, spend ads, jumlah order per platform → sheet', desc:'Catat performa harian tiap marketplace ke sheet tracking.' }
-  ]},
-  { time:'09.45–10.30', title:'Affiliate Specialist Crosscek', items:[
-    { label:'Cek konten affiliate/KOL yang baru tayang hari ini', desc:'Pastikan konten sesuai brief, cek engagement awal.' },
-    { label:'Cek konten yang kena flag/report (klaim kesehatan produk herbal rawan takedown)', desc:'Klaim berlebihan soal khasiat produk herbal rawan kena takedown platform.' },
-    { label:'Pantau & approve komisi yang perlu diverifikasi', desc:'Verifikasi order valid sebelum komisi affiliate disetujui.' },
-    { label:'Follow up affiliate yang belum posting sesuai jadwal', desc:'Ingatkan affiliate/KOL yang telat upload konten sesuai jadwal yang disepakati.' },
-    { label:'Rekap: jumlah konten tayang, estimasi GMV affiliate, affiliate baru → sheet', desc:'Catat progress affiliate hari ini ke sheet tracking.' }
-  ]},
-  { time:'10.30–12.00', title:'Deep Work Iklan (Optimasi)', items:[
-    { label:'Optimasi iklan: pause yang boncos, naikkan budget yang bagus', desc:'Alokasikan ulang budget dari campaign yang boros ke yang performanya bagus.' },
-    { label:'Update target audiens/creative kalau perlu', desc:'Refresh targeting atau materi iklan yang mulai kurang efektif.' }
-  ]},
-  { time:'12.00–13.00', title:'Istirahat', items:[
-    { label:'Jeda makan siang — jangan buka laporan dulu 🙂', desc:'Waktu istirahat, boleh benar-benar off dari kerjaan sebentar.' }
-  ]},
-  { time:'13.00–13.30', title:'Pengecekan Siang', items:[
-    { label:'Cek ulang stok SKU utama', desc:'Pastikan stok SKU andalan masih aman sampai sore/malam.' },
-    { label:'Cek performa campaign vs target harian (on track/tidak)', desc:'Lihat apakah pencapaian sejauh ini masih sesuai jalur target harian.' }
-  ]},
-  { time:'13.30–14.30', title:'Pendataan & Laporan', items:[
-    { label:'Rapikan data advertiser (spend, CPA, ROAS) ke sheet', desc:'Pastikan data iklan hari ini sudah rapi dan konsisten di sheet.' },
-    { label:'Update data marketplace & affiliate kalau belum sempat pagi', desc:'Lengkapi data yang tertunda dari sesi pagi.' }
-  ]},
-  { time:'14.30–15.30', title:'Koordinasi & Follow-up', items:[
-    { label:'Diskusi kendala hari ini (advertiser/marketplace/affiliate)', desc:'Bahas kendala tim hari ini supaya cepat dicarikan solusi.' },
-    { label:'Follow-up hal yang butuh keputusan sebagai leader', desc:'Selesaikan hal-hal yang nunggu approval/keputusan dari kamu.' }
-  ]},
-  { time:'15.30–16.00', title:'Pengecekan Sore', items:[
-    { label:'Cek review/rating baru masuk', desc:'Pantau review terbaru sore ini, respon kalau ada yang butuh perhatian.' },
-    { label:'Approve komisi affiliate yang masuk', desc:'Proses persetujuan komisi affiliate yang sudah terverifikasi.' },
-    { label:'Cek ulang performa iklan sore, adjust budget/top up kalau perlu', desc:'Cek delivery iklan sore hari, top up saldo kalau mendekati habis.' }
-  ]},
-  { time:'16.00–16.30', title:'Wrap-up & Planning Besok', items:[
-    { label:'Pastikan rekap angka penting hari ini sudah lengkap di sheet', desc:'Cek sekali lagi semua data harian sudah terisi lengkap.' },
-    { label:'Tulis 3 prioritas paling penting untuk besok', desc:'Siapkan fokus kerja besok supaya start pagi lebih terarah.' }
-  ]}
-];
+/* ============ CHECKLIST HARIAN SPV (mengikuti struktur tim SPV) ============ */
+/* Senin–Jumat 08.00–16.30, Sabtu 08.00–14.30 */
+const S = (time, title, items)=>({ time, title, items });
 
-/* Sabtu: 08.00–14.30 (jam kerja lebih pendek, sekaligus tutup minggu) */
-const SATURDAY_TEMPLATE = [
-  { time:'08.00–08.40', title:'Morning Check — Advertiser Meta (Mingguan)', items:[
-    { label:'Cek performa iklan semalam & approval status', desc:'Review performa iklan singkat sebelum masuk ke rekap mingguan.' },
-    { label:'Cek saldo akun iklan → top up kalau mendekati habis', desc:'Pastikan saldo cukup untuk operasional sampai Senin.' },
-    { label:'Rekap spend, CPA, ROAS seminggu → sheet', desc:'Kumpulkan total angka-angka iklan selama seminggu terakhir.' }
-  ]},
-  { time:'08.40–09.20', title:'Marketplace Check (Mingguan)', items:[
-    { label:'Cek omzet & ROAS per platform (Shopee, Lazada, TikTok Shop) seminggu', desc:'Lihat performa seminggu tiap platform, bandingkan satu sama lain.' },
-    { label:'Cek stok kritis untuk restock sebelum minggu depan', desc:'Pastikan tidak ada SKU yang akan habis pas awal minggu depan.' },
-    { label:'Bandingkan pencapaian dengan target mingguan', desc:'Cek gap antara realisasi dan target yang sudah ditetapkan.' }
-  ]},
-  { time:'09.20–10.00', title:'Affiliate Specialist Crosscek (Mingguan)', items:[
-    { label:'Rekap komisi & estimasi GMV affiliate seminggu', desc:'Kumpulkan total komisi dan estimasi GMV dari seluruh affiliate.' },
-    { label:'Cek status sampel yang belum terkirim/dipakai', desc:'Pastikan sampel produk untuk affiliate/KOL tidak menumpuk atau nyasar.' },
-    { label:'Cek leaderboard affiliate: top performer vs yang perlu di-push/drop', desc:'Identifikasi affiliate terbaik untuk di-scale dan yang kurang efektif untuk dievaluasi.' }
-  ]},
-  { time:'10.00–10.50', title:'Deep Work Iklan (Optimasi Mingguan)', items:[
-    { label:'Rotasi/refresh creative Meta Ads yang mulai fatigue', desc:'Ganti creative yang frequency-nya sudah tinggi dan CTR menurun.' },
-    { label:'Geser budget dari campaign/channel underperform ke overperform', desc:'Realokasi budget mingguan supaya lebih efisien.' }
-  ]},
-  { time:'10.50–11.20', title:'Istirahat', items:[
-    { label:'Jeda sebentar sebelum lanjut ke sesi evaluasi mingguan 🙂', desc:'Recharge dulu sebelum sesi evaluasi yang lebih berat.' }
-  ]},
-  { time:'11.20–12.10', title:'Evaluasi Mingguan per Divisi', items:[
-    { label:'Target vs Aktual: Advertiser Meta, Marketplace, Affiliate — cari penyebab yang di bawah target', desc:'Analisa akar masalah untuk divisi yang belum mencapai target minggu ini.' },
-    { label:'Audit kompetitor singkat (harga, promo, angle creative)', desc:'Cek strategi kompetitor minggu ini sebagai bahan pembanding.' }
-  ]},
-  { time:'12.10–13.10', title:'Pendataan & Laporan Mingguan', items:[
-    { label:'Konsolidasi data seminggu (advertiser, marketplace, affiliate) ke sheet', desc:'Gabungkan semua data mingguan jadi satu laporan rapi.' },
-    { label:'Siapkan bahan kalau ada laporan ke atasan/direksi', desc:'Siapkan ringkasan dan poin penting untuk dilaporkan ke atasan.' }
-  ]},
-  { time:'13.10–14.00', title:'Koordinasi & Keputusan Mingguan', items:[
-    { label:'Diskusi kendala minggu ini yang masih menggantung', desc:'Bahas isu-isu yang belum selesai sepanjang minggu ini.' },
-    { label:'Keputusan: lanjut/stop affiliate tertentu, adjust budget minggu depan', desc:'Finalisasi keputusan strategis untuk minggu depan.' }
-  ]},
-  { time:'14.00–14.30', title:'Wrap-up & Susun Prioritas Minggu Depan', items:[
-    { label:'Cek performa iklan terakhir sebelum weekend', desc:'Pastikan campaign dalam kondisi aman sebelum libur.' },
-    { label:'Tulis 3 prioritas utama untuk minggu depan', desc:'Rencanakan fokus utama untuk memulai minggu depan.' }
-  ]}
-];
+const CEK_META = ['Spending terserap vs jatah dan CPL real per brand', 'Saldo akun iklan aman', 'Lead CS, closing, follow up CS DL dan CRM, pengiriman (CS support)'];
+const CEK_MP = ['Spending dan ROAS (min. 3,7) per brand', 'Omzet, jadwal host live, dan affiliate', 'TikTok: upload video dan kesehatan toko (rating min. 4,5, balas min. 95%)'];
+const CEK_CR = ['Request yang tertahan atau terlambat', 'Konten siap tayang sesuai kebutuhan advertiser'];
+const PAGI = S('08.00–09.30', 'Cek Angka 3 Divisi', ['Meta: ' + CEK_META[0], 'Meta: ' + CEK_META[1], 'Meta: ' + CEK_META[2], 'Marketplace: ' + CEK_MP[0], 'Marketplace: ' + CEK_MP[1], 'Marketplace: ' + CEK_MP[2], 'Creative: ' + CEK_CR[0], 'Creative: ' + CEK_CR[1]]);
+const ISTIRAHAT = S('12.00–13.00', 'Istirahat', ['Jeda makan siang']);
+const ESKALASI = ['Pilah masalah yang masuk: teknis atau SDM', 'Catat pelanggaran atau kejadian SDM (tanggal, kejadian, tindak lanjut)'];
+const TUTUP = S('16.00–16.30', 'Wrap-up', ['Rekap yang sudah beres', 'Tulis 3 prioritas untuk besok']);
+
+const DAY_TEMPLATES = {
+  1: [
+    S('08.00–09.30', 'Rekap Data Pekan Lalu + Cek Angka', ['Rekap angka pekan lalu tiap staf Marketplace vs target KPI', 'Meta: ' + CEK_META[0], 'Meta: ' + CEK_META[1], 'Creative: ' + CEK_CR[0]]),
+    S('09.30–10.30', 'Evaluasi Staf Marketplace (SPV langsung)', ['Tiap staf: angka pekan lalu, 1 hal berhasil, 1 hambatan', '1–2 tindak lanjut per staf, batas Jumat', 'Sebut pencapaian divisi', 'Pastikan Leader Meta dan Leader Creative evaluasi stafnya']),
+    S('10.30–12.00', 'Tindak Lanjut + Eskalasi', ESKALASI),
+    ISTIRAHAT,
+    S('13.00–16.00', 'Pantau Divisi', ['Cek ulang spending dan CPL Meta', 'Cek ulang spending dan ROAS Marketplace', 'Kumpulkan catatan evaluasi dari kedua leader']),
+    TUTUP
+  ],
+  2: [
+    S('08.00–09.30', 'Cek Angka + Siapkan Evaluasi Leader', ['Meta: ' + CEK_META[0], 'Marketplace: ' + CEK_MP[0], 'Baca catatan evaluasi hari Senin']),
+    S('09.30–10.30', 'Evaluasi Leader Meta', ['Ringkasan angka divisi dan staf yang butuh perhatian', 'Pelanggaran disiplin: sudah ditindak atau belum', 'Prioritas pekan ini (1–2 saja)']),
+    S('11.00–12.00', 'Evaluasi Leader Creative', ['Konten siap tayang vs kebutuhan, dan konten winning', 'Putuskan rebutan slot Creative antar divisi', 'Prioritas pekan ini (1–2 saja)']),
+    ISTIRAHAT,
+    S('13.00–16.00', 'Siapkan Bahan Rabu', ['Rekap satu halaman: Meta', 'Rekap satu halaman: Marketplace', 'Rekap satu halaman: Creative', 'Daftar yang perlu keputusan GM'].concat(ESKALASI)),
+    TUTUP
+  ],
+  3: [
+    PAGI,
+    S('09.30–12.00', 'Final Rekap untuk GM', ['Cek ulang angka di rekap tiap divisi', 'Siapkan kebutuhan orang, alat, atau anggaran'].concat(ESKALASI)),
+    ISTIRAHAT,
+    S('14.00–15.00', 'Evaluasi dengan GM, MO, dan HRD', ['Bawa rekap satu halaman per divisi', 'Sampaikan usulan KPI atau bonus kalau ada', 'Catat keputusan GM']),
+    S('15.00–16.00', 'Teruskan Keputusan', ['Bagikan keputusan ke leader dan staf Marketplace', 'Tentukan penanggung jawab dan batas waktunya']),
+    TUTUP
+  ],
+  4: [
+    PAGI,
+    S('09.30–12.00', 'Jalankan Keputusan GM', ['Cek progres tindak lanjut tiap divisi', 'Bantu hambatan yang tidak bisa diselesaikan leader']),
+    ISTIRAHAT,
+    S('13.00–16.00', 'Pembinaan + Koordinasi', ['Dampingi staf atau divisi yang angkanya turun', 'Pastikan advertiser sudah mengisi hasil tiap konten'].concat(ESKALASI)),
+    TUTUP
+  ],
+  5: [
+    PAGI,
+    S('09.30–12.00', 'Tagih Tindak Lanjut', ['Cek tindak lanjut yang batasnya hari ini', 'Catat yang belum selesai beserta alasannya'].concat(ESKALASI)),
+    ISTIRAHAT,
+    S('13.00–16.00', 'Rapikan Data Pekan Ini', ['Data Meta: spending, lead, CPL', 'Data Marketplace: spending, omzet, ROAS', 'Cek keputusan yang masih tertunda']),
+    TUTUP
+  ],
+  6: [
+    S('08.00–09.30', 'Cek Angka 3 Divisi', PAGI.items),
+    S('09.30–11.15', 'Tutup Pekan', ['Review capaian pekan ini vs target tiap divisi'].concat(ESKALASI)),
+    S('11.15–11.45', 'Istirahat', ['Jeda sebentar']),
+    S('11.45–14.30', 'Siapkan Pekan Depan', ['Pastikan jadwal live dan konten pekan depan sudah ada', 'Siapkan bahan evaluasi hari Senin', 'Tulis 3 prioritas pekan depan'])
+  ]
+};
+
+const AWAL_BULAN = ['Catat jatah spending dan batas CPL tiap brand', 'Catat jatah spending Marketplace per orang dan per brand', 'Pastikan kebutuhan konten advertiser sudah masuk ke Leader Creative', 'Usulkan target dan KPI bulan ini ke GM'];
+const AKHIR_BULAN = ['Periksa penetapan konten winning', 'Periksa data ekspor platform sebelum bonus dihitung', 'Rekap KPI tiap divisi dan ajukan usulan bonus', 'Isi evaluasi karyawan masa percobaan (kalau ada)'];
 
 function getTodayTemplate(){
-  const dow = new Date().getDay(); // 0=Minggu ... 6=Sabtu
-  if (dow >= 1 && dow <= 5) return { template: WEEKDAY_TEMPLATE, label: 'Jam kerja 08.00–16.30' };
-  if (dow === 6) return { template: SATURDAY_TEMPLATE, label: 'Jam kerja 08.00–14.30' };
-  return { template: null, label: 'Hari libur' };
+  const now = new Date();
+  const dow = now.getDay(); // 0=Minggu ... 6=Sabtu
+  if (dow === 0) return { template: null, label: 'Hari libur' };
+  const tgl = now.getDate();
+  const akhir = new Date(now.getFullYear(), now.getMonth()+1, 0).getDate();
+  const template = DAY_TEMPLATES[dow].slice();
+  if (tgl <= 5) template.push({ time:'Tgl 1–5', title:'Tugas Awal Bulan', items:AWAL_BULAN, monthly:'awal' });
+  if (tgl >= akhir - 4) template.push({ time:'Akhir bulan', title:'Tugas Akhir Bulan', items:AKHIR_BULAN, monthly:'akhir' });
+  return { template, label: dow === 6 ? 'Jam kerja 08.00–14.30' : 'Jam kerja 08.00–16.30' };
 }
 
-function checklistStorageKey(){ return 'checklistHarian_' + todayISO(); }
-
-function loadChecklistState(){
-  try{
-    const raw = localStorage.getItem(checklistStorageKey());
-    return raw ? JSON.parse(raw) : {};
-  }catch(e){ return {}; }
+function checklistStorageKey(){ return 'checklistSpv_' + todayISO(); }
+function monthlyStorageKey(){ return 'checklistSpvBulan_' + todayISO().slice(0,7); }
+function readStore(key){
+  try{ return JSON.parse(localStorage.getItem(key)) || {}; }catch(e){ return {}; }
 }
-function saveChecklistState(state){
-  try{ localStorage.setItem(checklistStorageKey(), JSON.stringify(state)); }catch(e){}
+function writeStore(key, state){
+  try{ localStorage.setItem(key, JSON.stringify(state)); }catch(e){}
 }
+function saveChecklistState(state){ writeStore(checklistStorageKey(), state); }
 
 function renderChecklist(){
   const dateLabel = document.getElementById('clDateLabel');
   const clSub = document.getElementById('clSub');
   const today = new Date();
-  const todayStr = todayISO();
   const { template, label } = getTodayTemplate();
   dateLabel.textContent = 'Checklist — ' + HARI[today.getDay()] + ', ' + today.getDate() + ' ' + BULAN[today.getMonth()] + ' ' + today.getFullYear();
-  if (clSub) clSub.textContent = label + ' · Advertiser Meta · Marketplace · Affiliate Specialist';
+  if (clSub) clSub.textContent = label + ' · SPV: Meta · Marketplace · Creative';
 
   const wrap = document.getElementById('checklistList');
   const progressWrap = document.querySelector('.cl-progress-wrap');
@@ -2788,42 +2314,20 @@ function renderChecklist(){
   }
   if (progressWrap) progressWrap.style.display = '';
 
-  const state = loadChecklistState();
-  let total = 0, doneCount = 0, problemOpen = 0, problemSolved = 0;
+  const daily = readStore(checklistStorageKey()), monthly = readStore(monthlyStorageKey());
+  let total = 0, doneCount = 0;
 
   wrap.innerHTML = template.map((section, si)=>{
-    const rows = section.items.map((item, ii)=>{
-      const label = typeof item === 'string' ? item : item.label;
-      const desc = typeof item === 'string' ? '' : (item.desc || '');
-      const id = 's' + si + 'i' + ii;
+    const rows = section.items.map((label, ii)=>{
+      const id = section.monthly ? section.monthly + ii : 's' + si + 'i' + ii;
+      const state = section.monthly ? monthly : daily;
       total++;
       const isDone = !!state[id];
       if (isDone) doneCount++;
-
-      const prob = PROBLEMS.find(p=> p.id === (todayStr + '__' + id));
-      const isMasalah = !!prob;
-      const localStatus = state[id + '_status'] || null; // 'bagus' | null (dipakai kalau bukan masalah)
-      const status = isMasalah ? 'masalah' : localStatus;
-      const note = prob ? prob.catatan : '';
-      const solved = prob ? prob.status === 'Solved' : false;
-      if (isMasalah){ solved ? problemSolved++ : problemOpen++; }
-
       return `
-        <div class="cl-item ${isDone?'done':''} ${status==='masalah'?'has-problem':''} ${solved?'solved':''}" data-id="${id}" data-si="${si}">
+        <div class="cl-item ${isDone?'done':''}" data-id="${id}" data-monthly="${section.monthly?1:''}">
           <div class="cl-check">${isDone?'✓':''}</div>
-          <div class="cl-item-main">
-            <div class="cl-item-label">${esc(label)}</div>
-            ${desc ? `<div class="cl-item-desc">${esc(desc)}</div>` : ''}
-            <div class="cl-status-row">
-              <button type="button" class="cl-status-btn good ${status==='bagus'?'active':''}" data-value="bagus">✅ Aman / Bagus</button>
-              <button type="button" class="cl-status-btn bad ${status==='masalah'?'active':''}" data-value="masalah">⚠️ Ada Masalah</button>
-              ${status==='masalah' ? `
-                <div class="cl-problem-box">
-                  <textarea class="cl-problem-note" placeholder="Tulis detail masalahnya di sini...">${esc(note)}</textarea>
-                  <button type="button" class="cl-solve-btn ${solved?'solved':''}">${solved?'✅ Sudah Solved':'Tandai Sudah Solved'}</button>
-                </div>` : ''}
-            </div>
-          </div>
+          <div class="cl-item-label">${esc(label)}</div>
         </div>`;
     }).join('');
     return `
@@ -2840,204 +2344,24 @@ function renderChecklist(){
   document.getElementById('clProgressFill').style.width = pct + '%';
   document.getElementById('clProgressText').textContent = doneCount + ' / ' + total + ' selesai';
 
-  const summaryEl = document.getElementById('clProblemSummary');
-  if (summaryEl){
-    if (problemOpen > 0){
-      summaryEl.innerHTML = `<div class="cl-problem-summary">⚠️ ${problemOpen} masalah belum solved${problemSolved?` · ${problemSolved} sudah solved`:''} · lihat riwayat →</div>`;
-    } else if (problemSolved > 0){
-      summaryEl.innerHTML = `<div class="cl-problem-summary ok">✅ Semua masalah (${problemSolved}) sudah solved · lihat riwayat →</div>`;
-    } else {
-      summaryEl.innerHTML = '';
-    }
-    const summaryPill = summaryEl.querySelector('.cl-problem-summary');
-    if (summaryPill) summaryPill.onclick = openProblemHistory;
-  }
-
   wrap.querySelectorAll('.cl-item').forEach(el=>{
-    const id = el.dataset.id;
-    const si = Number(el.dataset.si);
-    const section = template[si];
-    const ii = Number(id.split('i')[1]);
-    const itemRaw = section.items[ii];
-    const itemLabel = typeof itemRaw === 'string' ? itemRaw : itemRaw.label;
-    const recId = todayStr + '__' + id;
-
-    el.addEventListener('click', (e)=>{
-      if (e.target.closest('.cl-status-btn') || e.target.closest('.cl-solve-btn') || e.target.closest('.cl-problem-note')) return;
-      const s = loadChecklistState();
+    el.onclick = ()=>{
+      const key = el.dataset.monthly ? monthlyStorageKey() : checklistStorageKey();
+      const s = readStore(key);
+      const id = el.dataset.id;
       s[id] = !s[id];
-      saveChecklistState(s);
+      writeStore(key, s);
       renderChecklist();
-    });
-
-    el.querySelectorAll('.cl-status-btn').forEach(btn=>{
-      btn.addEventListener('click', (e)=>{
-        e.stopPropagation();
-        const s = loadChecklistState();
-        const val = btn.dataset.value;
-        const wasMasalah = PROBLEMS.some(p=> p.id === recId);
-
-        if (val === 'masalah'){
-          if (wasMasalah){
-            // toggle off: hapus dari PROBLEMS + sync hapus ke sheet
-            PROBLEMS = PROBLEMS.filter(p=> p.id !== recId);
-            saveProblemsLocalCache();
-            lastLocalEditAt = Date.now();
-            pushToSheet({ sheet:'checklistmasalah', type:'delete', id: recId });
-          } else {
-            // aktifkan status masalah: buat/replace record baru
-            s[id + '_status'] = null; // bukan 'bagus' lagi
-            const newRec = { id: recId, tanggal: todayStr, section: section.title, item: itemLabel, catatan:'', status:'Belum Solved' };
-            PROBLEMS = PROBLEMS.filter(p=> p.id !== recId).concat([newRec]);
-            saveProblemsLocalCache();
-            lastLocalEditAt = Date.now();
-            pushToSheet({ sheet:'checklistmasalah', type:'upsert', id: recId, tanggal: todayStr, section: section.title, item: itemLabel, catatan:'', status:'Belum Solved' });
-          }
-        } else {
-          // tombol "bagus": kalau lagi masalah, matikan dulu statusnya
-          if (wasMasalah){
-            PROBLEMS = PROBLEMS.filter(p=> p.id !== recId);
-            saveProblemsLocalCache();
-            lastLocalEditAt = Date.now();
-            pushToSheet({ sheet:'checklistmasalah', type:'delete', id: recId });
-            s[id + '_status'] = 'bagus';
-          } else {
-            s[id + '_status'] = (s[id + '_status'] === 'bagus') ? null : 'bagus';
-          }
-        }
-        saveChecklistState(s);
-        renderChecklist();
-      });
-    });
-
-    const solveBtn = el.querySelector('.cl-solve-btn');
-    if (solveBtn){
-      solveBtn.addEventListener('click', (e)=>{
-        e.stopPropagation();
-        const rec = PROBLEMS.find(p=> p.id === recId);
-        if (!rec) return;
-        rec.status = (rec.status === 'Solved') ? 'Belum Solved' : 'Solved';
-        saveProblemsLocalCache();
-        lastLocalEditAt = Date.now();
-        pushToSheet({ sheet:'checklistmasalah', type:'upsert', id: rec.id, tanggal: rec.tanggal, section: rec.section, item: rec.item, catatan: rec.catatan, status: rec.status });
-        renderChecklist();
-      });
-    }
-
-    const noteArea = el.querySelector('.cl-problem-note');
-    if (noteArea){
-      noteArea.addEventListener('click', e=> e.stopPropagation());
-      noteArea.addEventListener('input', ()=>{
-        const rec = PROBLEMS.find(p=> p.id === recId);
-        if (!rec) return;
-        rec.catatan = noteArea.value;
-        saveProblemsLocalCache();
-        lastLocalEditAt = Date.now();
-      });
-      noteArea.addEventListener('blur', ()=>{
-        const rec = PROBLEMS.find(p=> p.id === recId);
-        if (!rec) return;
-        pushToSheet({ sheet:'checklistmasalah', type:'upsert', id: rec.id, tanggal: rec.tanggal, section: rec.section, item: rec.item, catatan: rec.catatan, status: rec.status });
-      });
-    }
+    };
   });
 }
 
 document.getElementById('btnResetChecklist').onclick = ()=>{
-  if (!confirm('Reset semua centang checklist hari ini? (Catatan masalah yang sudah tersimpan tidak akan terhapus)')) return;
+  if (!confirm('Reset semua centang checklist hari ini?')) return;
   saveChecklistState({});
   renderChecklist();
   toast('Checklist hari ini direset');
 };
-
-/* ============ RIWAYAT MASALAH (lintas tanggal & lintas device via Sheet) ============ */
-function getTemplateForDate(dateObj){
-  const dow = dateObj.getDay();
-  if (dow >= 1 && dow <= 5) return WEEKDAY_TEMPLATE;
-  if (dow === 6) return SATURDAY_TEMPLATE;
-  return null;
-}
-
-function collectProblemHistory(){
-  const byDate = {};
-  PROBLEMS.forEach(p=>{
-    if (!p.tanggal) return;
-    if (!byDate[p.tanggal]) byDate[p.tanggal] = [];
-    byDate[p.tanggal].push({
-      label: p.item,
-      sectionTitle: p.section,
-      note: p.catatan || '',
-      solved: p.status === 'Solved'
-    });
-  });
-  const results = Object.keys(byDate).map(dateStr=>{
-    const dateObj = new Date(dateStr + 'T00:00:00');
-    return { dateStr, dateObj, problems: byDate[dateStr] };
-  }).filter(d=> !isNaN(d.dateObj.getTime()));
-  results.sort((a,b)=> b.dateObj - a.dateObj);
-  return results;
-}
-
-function renderProblemHistory(){
-  const body = document.getElementById('phDrawerBody');
-  const history = collectProblemHistory();
-
-  if (!history.length){
-    body.innerHTML = `<div class="ph-empty-note">Belum ada masalah yang tercatat di checklist manapun. Kalau ada item ditandai "⚠️ Ada Masalah", riwayatnya bakal muncul di sini — termasuk setelah ganti hari.</div>`;
-    return;
-  }
-
-  const totalOpen = history.reduce((sum,d)=> sum + d.problems.filter(p=>!p.solved).length, 0);
-  const sub = document.getElementById('phDrawerSub');
-  if (sub) sub.textContent = totalOpen > 0
-    ? `${totalOpen} masalah dari total ${history.length} hari masih belum solved`
-    : `Semua masalah dari ${history.length} hari sudah solved`;
-
-  body.innerHTML = history.map(day=>{
-    const openCount = day.problems.filter(p=>!p.solved).length;
-    const solvedCount = day.problems.length - openCount;
-    const dateLabel = HARI[day.dateObj.getDay()] + ', ' + day.dateObj.getDate() + ' ' + BULAN[day.dateObj.getMonth()] + ' ' + day.dateObj.getFullYear();
-    const items = day.problems.map(p=>`
-      <div class="ph-item ${p.solved?'solved':''}">
-        <div class="ph-item-label">${esc(p.label)}</div>
-        <div class="ph-item-section">${esc(p.sectionTitle)}</div>
-        <div class="ph-item-note ${p.note?'':'empty'}">${p.note ? esc(p.note) : 'Tidak ada catatan ditulis.'}</div>
-        <div class="ph-item-status ${p.solved?'solved':'open'}">${p.solved?'✅ Sudah Solved':'⚠️ Belum Solved'}</div>
-      </div>`).join('');
-    return `
-      <div class="ph-day">
-        <div class="ph-day-head">
-          <div class="ph-day-date">${esc(dateLabel)}</div>
-          <div class="ph-day-badges">
-            ${openCount ? `<div class="ph-badge open">${openCount} belum solved</div>` : ''}
-            ${solvedCount ? `<div class="ph-badge solved">${solvedCount} solved</div>` : ''}
-          </div>
-        </div>
-        ${items}
-      </div>`;
-  }).join('');
-}
-
-function openProblemHistory(){
-  renderProblemHistory();
-  document.getElementById('problemHistoryOverlay').classList.add('open');
-  if (getAppsScriptUrl()){
-    const sub = document.getElementById('phDrawerSub');
-    if (sub) sub.textContent = '🔄 Menarik data terbaru dari Sheet...';
-    pullFromSheet(true).then(res=>{
-      renderProblemHistory();
-      if (viewMode === 'checklist') renderChecklist();
-    });
-  }
-}
-function closeProblemHistory(){
-  document.getElementById('problemHistoryOverlay').classList.remove('open');
-}
-document.getElementById('btnProblemHistory').onclick = openProblemHistory;
-document.getElementById('phDrawerClose').onclick = closeProblemHistory;
-document.getElementById('problemHistoryOverlay').addEventListener('click', (e)=>{
-  if (e.target.id === 'problemHistoryOverlay') closeProblemHistory();
-});
 
 /* ============ CALENDAR ============ */
 function renderCalendar(){
@@ -3378,12 +2702,6 @@ document.getElementById('btnConfirmDelete').onclick = ()=>{
     renderKaryawanView();
     pushToSheet({ type:'delete', sheet:'logkaryawan', id:deletingId });
     toast('Log tugas dihapus');
-  } else if (deletingKind === 'keu'){
-    KEUANGAN = KEUANGAN.filter(x=>x.id!==deletingId);
-    saveKeuLocalCache();
-    renderKeuView();
-    pushToSheet({ type:'delete', sheet:'keuangan', id:deletingId });
-    toast('Transaksi dihapus');
   } else {
     TASKS = TASKS.filter(t=>t.id!==deletingId);
     saveLocalCache();
@@ -3405,9 +2723,7 @@ function refreshAll(){
   renderNodateCard();
   if (viewMode === 'list') renderAgenda();
   if (viewMode === 'evaluasi') renderEvalView();
-  if (viewMode === 'keuangan') renderKeuView();
   if (viewMode === 'karyawan') renderKaryawanView();
-  if (viewMode === 'checklist') renderChecklist();
 }
 
 /* ============ NAV + FILTERS + SEARCH ============ */
@@ -3428,7 +2744,6 @@ document.getElementById('searchInput').addEventListener('input', (e)=>{
 document.getElementById('btnAddToday').onclick = ()=>{
   if (viewMode === 'evaluasi') openEvalDrawer(null);
   else if (viewMode === 'karyawan') openEmpDrawer(null);
-  else if (viewMode === 'keuangan') openKeuDrawer(null);
   else openDrawer(todayISO());
 };
 document.getElementById('drawerClose').onclick = closeDrawer;
@@ -3438,9 +2753,8 @@ document.getElementById('dayOverlay').addEventListener('click', (e)=>{
 
 /* ============ SETTINGS MODAL ============ */
 document.getElementById('btnSettings').onclick = ()=>{
-  document.getElementById('localDataInfo').textContent = TASKS.length + ' tugas, ' + EVALS.length + ' catatan, ' + EMPLOYEES.length + ' karyawan baru, ' + EMPLOGS.length + ' log tugas, ' + PROBLEMS.length + ' catatan masalah checklist & ' + KEUANGAN.length + ' transaksi uang harian tersimpan di perangkat ini.';
+  document.getElementById('localDataInfo').textContent = TASKS.length + ' tugas, ' + EVALS.length + ' catatan, ' + EMPLOYEES.length + ' karyawan baru & ' + EMPLOGS.length + ' log tugas tersimpan di perangkat ini.';
   renderKategoriManageList();
-  renderKeuKategoriManageLists();
   document.getElementById('settingsOverlay').classList.add('open');
 };
 document.getElementById('btnCloseSettings').onclick = ()=> document.getElementById('settingsOverlay').classList.remove('open');
@@ -3456,7 +2770,7 @@ document.getElementById('btnTestConn').onclick = async ()=>{
   msg.textContent = '🔄 Menguji koneksi...'; msg.style.color = 'var(--muted)';
   saveAppsScriptUrl();
   const res = await pullFromSheet(true);
-  if (res === 'ok'){ msg.textContent = '✅ Koneksi berhasil — data tersinkron termasuk sheet "Checklist Masalah" & "Uang Harian".'; msg.style.color = '#2BAE66'; }
+  if (res === 'ok'){ msg.textContent = '✅ Koneksi berhasil — data berhasil ditarik dari sheet "ToDo" & "Evaluasi Mingguan".'; msg.style.color = '#2BAE66'; }
   else { msg.textContent = '❌ ' + (lastSyncError || 'Gagal terhubung. Pastikan URL benar dan akses "Anyone".'); msg.style.color = '#E0546B'; }
   refreshAll();
 };
@@ -3594,26 +2908,6 @@ async function pullFromSheet(silent){
       catatan: String(r.catatan || '').trim()
     })).filter(r=> r.id && r.tugas && r.karyawanId);
     saveLogLocalCache();
-
-    PROBLEMS = (json.problems || []).map(r=>({
-      id: String(r.id || '').trim(),
-      tanggal: String(r.tanggal || '').trim(),
-      section: String(r.section || '').trim(),
-      item: String(r.item || '').trim(),
-      catatan: String(r.catatan || '').trim(),
-      status: String(r.status || '').trim() || 'Belum Solved'
-    })).filter(r=> r.id && r.tanggal);
-    saveProblemsLocalCache();
-
-    KEUANGAN = (json.keuangan || []).map(r=>({
-      id: String(r.id || '').trim(),
-      tanggal: String(r.tanggal || '').trim(),
-      tipe: String(r.tipe || '').trim() || 'Keluar',
-      kategori: String(r.kategori || '').trim(),
-      jumlah: Number(r.jumlah) || 0,
-      keterangan: String(r.keterangan || '').trim()
-    })).filter(r=> r.id && r.tanggal);
-    saveKeuLocalCache();
     const now = new Date();
     note.textContent = '🔄 Tersinkron ' + String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0') + ':' + String(now.getSeconds()).padStart(2,'0');
     return 'ok';
@@ -3842,9 +3136,6 @@ function startLiveClock(){
   loadEvalLocalCache();
   loadEmpLocalCache();
   loadLogLocalCache();
-  loadProblemsLocalCache();
-  loadKeuLocalCache();
-  loadKeuKategoriLists();
   loadKategoriList();
   activeKategori = new Set(KATEGORI_LIST);
   renderKategoriFilters();
